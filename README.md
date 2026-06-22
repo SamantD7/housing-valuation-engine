@@ -67,26 +67,3 @@ npm run dev
 *The dev server will spin up at `http://localhost:5173/`.*
 
 ---
-
-## 📦 Production Deployment
-
-The project is structured to make cloud deployments simple and cost-free:
-
-### Backend Deployment (Render / Railway)
-1. Push code to GitHub.
-2. Link repository to a new **Web Service** on **Render.com**.
-3. Use the following configuration:
-   * **Runtime**: `Python`
-   * **Build Command**: `pip install -r requirements.txt`
-   * **Start Command**: `uvicorn server:app --host 0.0.0.0 --port $PORT`
-4. Copy the resulting endpoint URL (e.g. `https://my-backend.onrender.com`).
-
-### Frontend Deployment (Vercel / Netlify)
-1. Link repository to **Vercel.com**.
-2. Set configuration properties:
-   * **Framework Preset**: `Vite`
-   * **Root Directory**: `frontend`
-3. Add Environment Variable:
-   * **Key**: `VITE_API_URL`
-   * **Value**: Your live Render backend URL.
-4. Click **Deploy**.
